@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Conheça o Dossiê Leonida, guia não oficial em PDF com mais de 100 localizações secretas de GTA 6.">
+<title>Dossiê Leonida | Mapa Completo GTA 6</title>
+<style>
+:root {
+  color-scheme: dark;
+  --plum: #290c30;
+  --pink: #ffacd2;
+  --cream: #fff2dc;
+  --muted: #f2cde0;
+  --yellow: #ffd249;
+  --border: #f0abd049;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at 50% 9%, #72315d 0%, transparent 28%),
+    linear-gradient(180deg, #37103c, #40143f 37%, #4b1a47 61%, #290c30);
+  color: var(--cream);
+  text-align: center;
+  font: 1rem/1.55 system-ui, sans-serif;
+}
+a { color: inherit; }
+h1,h2,h3,p { margin: 0; }
+h2 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.05; letter-spacing: -.045em; }
+h3 { font-size: 1.1rem; }
+p { color: var(--muted); }
+ul { margin: 0; padding: 0; list-style: none; }
+img { display: block; width: 100%; height: auto; }
+.wrap { width: min(1080px, calc(100% - 2rem)); margin-inline: auto; }
+.ribbon { padding: .55rem 1rem; background: linear-gradient(90deg, #ffa85f, #ffdc58, #ffa85f); color: #2b0b28; font-size: .875rem; font-weight: 850; }
+.brand { padding: 1rem 0; font-size: .875rem; font-weight: 850; color: var(--pink); letter-spacing: .16em; }
+.cover { overflow: hidden; border: 1px solid var(--border); border-radius: 1.2rem; box-shadow: 0 18px 70px #17051f9c; }
+.lead { display: grid; gap: .85rem; justify-items: center; padding: 1.4rem 0 2.4rem; }
+.lead p, .section-copy { max-width: 43ch; margin-inline: auto; font-size: clamp(1rem, 2.2vw, 1.17rem); }
+.pills { display: flex; justify-content: center; flex-wrap: wrap; gap: .5rem; }
+.pills li { padding: .3rem .65rem; border-radius: 999px; border: 1px solid var(--border); background: #2b0b3a73; font-size: .875rem; }
+.cta { display: inline-block; border: 0; border-radius: .6rem; padding: .8rem 1.35rem; background: linear-gradient(100deg,#ffb955,#ffdc58); color: #2b0b28; text-decoration: none; font: inherit; font-weight: 900; box-shadow: 0 6px 26px #ffb54530; }
+.cta:hover { background: #ffe37f; }
+.cta:disabled { cursor: default; opacity: .8; }
+section { padding: clamp(2rem, 6vw, 4.4rem) 0; }
+.section-copy { margin-top: .65rem; }
+.spotlight { background: linear-gradient(#2b0c3490,#290c3070), url('cidade.png') center 57% / cover; border-block: 1px solid var(--border); }
+.spots { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: clamp(.45rem,2vw,1rem); margin-top: 1.25rem; }
+.spot { overflow: hidden; border: 1px solid var(--border); background: #361139d9; border-radius: .75rem; }
+.spot-image { display: grid; place-items: center; aspect-ratio: 4/3; background: linear-gradient(145deg,#7a3f735e,#2b0c3c); color: var(--muted); font-size: .875rem; overflow: hidden; }
+.spot-image img { width: 100%; height: 100%; object-fit: cover; }
+.spot h3 { padding: .6rem .25rem; }
+.gallery { display: grid; grid-auto-flow: column; grid-auto-columns: clamp(145px, 28vw, 197px); gap: .75rem; overflow-x: auto; padding: .35rem .2rem .75rem; margin: 1rem auto 0; scroll-snap-type: x mandatory; justify-content: safe center; }
+.gallery figure { margin: 0; min-width: 0; border-radius: .65rem; border: 1px solid var(--border); background: #2c0d34; overflow: hidden; scroll-snap-align: start; }
+.gallery figure a { display: block; }
+.gallery figcaption { font-size: .875rem; padding: .5rem; }
+.hint { margin-top: .6rem; font-size: .875rem; }
+.band { border-block: 1px solid var(--border); background: radial-gradient(ellipse at top, #bb51804a, transparent 75%); }
+.mockup { width: min(620px,100%); margin: 1.2rem auto; border-radius: 1rem; overflow: hidden; border: 1px solid var(--border); }
+.offer-box { width: min(760px,100%); margin-inline: auto; padding: clamp(1rem,4vw,2.1rem); border: 1px solid #ffc46b88; border-radius: 1.2rem; background: linear-gradient(160deg,#652b56,#321135 70%); box-shadow: 0 18px 70px #23082270; }
+.eyebrow { margin: 0 0 .55rem; color: var(--yellow); font-size: .875rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
+.offer-box .mockup { width: min(580px,100%); }
+.price { margin: 1rem auto; }
+.price del { display: block; color: var(--muted); }
+.price strong { display: block; color: var(--yellow); font-size: clamp(2.9rem,8vw,4.7rem); line-height: 1.05; letter-spacing: -.06em; }
+.assurance { margin-top: .8rem; font-size: .9rem; }
+.faq { max-width: 620px; margin: 1rem auto 0; }
+details { border-bottom: 1px solid var(--border); padding: .75rem .2rem; }
+details p { margin: .45rem auto .15rem; max-width: 44ch; }
+summary { cursor: pointer; font-weight: 750; }
+footer { border-top: 1px solid var(--border); padding: 1.1rem 0 1.5rem; font-size: .875rem; }
+dialog { padding: 0; width: min(900px,calc(100% - 1.25rem)); max-height: 90dvh; border: 1px solid var(--border); border-radius: .85rem; background: var(--plum); color: var(--cream); }
+dialog::backdrop { background: #18091ae8; }
+dialog form { position: sticky; top: 0; background: var(--plum); padding: .5rem; }
+dialog .cta { padding: .35rem .85rem; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; }
+.gallery a:focus-visible { outline-offset: -3px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media(max-width:440px) { .spot h3,.spot-image { font-size: .8rem; } .cover { border-radius: .7rem; } }
+
+.lead p { max-width: 62ch; }
+.compact { padding-bottom: 0; }
+.band-section { border-block: 1px solid var(--border); }
+.restored h2, .closing h2 { max-width: 24ch; margin-inline: auto; }
+.restored .section-copy, #material .section-copy { max-width: 66ch; }
+.copy-grid, .bonus-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; margin: 1.25rem auto 0; }
+.copy-card, .bonus-card { background: #35113a; border: 1px solid var(--border); border-radius: .85rem; overflow: hidden; }
+.copy-card { padding: 1.1rem; }
+.copy-card p:last-child, .bonus-copy p:last-child { max-width: 48ch; margin: .45rem auto 0; }
+.subhead { margin-top: 1.7rem; }
+.fit-list { margin: .8rem auto 0; display: grid; gap: .5rem; color: var(--muted); }
+.bonus-art { aspect-ratio: 3/2; background: url('bonus-leonida.png') no-repeat; background-size: 200% 200%; }
+.bonus-one { background-position: left top; }
+.bonus-two { background-position: right top; }
+.bonus-three { background-position: left bottom; }
+.bonus-four { background-position: right bottom; }
+.bonus-copy { padding: 1.05rem; }
+.bonus-copy h3 { font-size: clamp(1.15rem,3vw,1.6rem); }
+.offer-items { margin: 1rem auto; width: min(490px,100%); display: grid; gap: .5rem; }
+.offer-items li { border-bottom: 1px solid var(--border); padding: .4rem .15rem .65rem; }
+.offer-items li span { margin-right: .25em; }
+.closing .cta { margin-top: 1rem; }
+@media(max-width:640px) { .copy-grid,.bonus-grid { grid-template-columns: 1fr; } }
+
+.spot-image { aspect-ratio: 16 / 10; }
+.spot h3 { padding: .6rem .25rem .2rem; }
+.spot p { margin-inline: .4rem; }
+.spot-credit { padding-bottom: .65rem; font-size: .78rem; }
+@media(max-width:720px) { .spots { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+.material-action { margin-top: 1.2rem; }
+</style>
+</head>
+<body>
+<header>
+  <p class="ribbon">⏳ OFERTA DE LANÇAMENTO POR TEMPO LIMITADO — ACESSO VITALÍCIO AO PREÇO DE HOJE</p>
+  <div class="wrap">
+    <p class="brand">DOSSIÊ LEONIDA · atualizado toda semana</p>
+    <h1 class="sr">Mapa Completo GTA 6: +100 Localizações Secretas de Carros Raros, Armas e Easter Eggs</h1>
+    <div class="cover"><img src="capa-casal.png" width="1672" height="941" fetchpriority="high" alt="Casal abraçado diante de um pôr do sol tropical"></div>
+    <div class="lead"><p>Cada carro raro, arma escondida e easter egg de Leonida com bairro, rua, referência visual e passo a passo pra achar, sem precisar remexer fórum nem vídeo de 40 minutos pra descobrir um detalhe.</p><ul class="pills"><li>📍 +100 locais catalogados</li><li>🗂️ 5 categorias</li><li>♻️ atualização grátis</li><li>📱 PDF, abre no celular</li></ul><a class="cta" href="#material">Quero o mapa completo</a></div>
+  </div>
+</header>
+<main>
+  <section class="spotlight" aria-labelledby="destaques">
+    <div class="wrap">
+      <h2 id="destaques">O que você vai encontrar</h2>
+      <div class="spots">
+<article class="spot" id="carro-raro">
+      <div class="spot-image"><img src="destaques/carro.webp" width="1000" height="605" loading="lazy" decoding="async" alt="’95 Grotti Cheetah"></div>
+      <h3>Carro Raro</h3>
+      <p>’95 Grotti Cheetah</p>
+      <p class="spot-credit">Imagem promocional · Rockstar Games</p>
+    </article>
+<article class="spot" id="arma-secreta">
+      <div class="spot-image"><img src="destaques/arma.webp" width="1000" height="563" loading="lazy" decoding="async" alt="Revólveres Hawk &amp; Little Morgan"></div>
+      <h3>Arma Secreta</h3>
+      <p>Revólveres Hawk &amp; Little Morgan</p>
+      <p class="spot-credit">Variante da Ultimate Edition · Rockstar Games</p>
+    </article>
+<article class="spot" id="t-rex">
+      <div class="spot-image"><img src="destaques/t-rex.webp" width="1000" height="750" loading="lazy" decoding="async" alt="Esqueleto de tiranossauro"></div>
+      <h3>T-Rex</h3>
+      <p>Esqueleto de tiranossauro</p>
+      <p class="spot-credit">Foto ilustrativa · TheUltimateGrass / Wikimedia Commons</p>
+    </article>
+<article class="spot" id="alienigena">
+      <div class="spot-image"><img src="destaques/alien.webp" width="1000" height="563" loading="lazy" decoding="async" alt="Easter egg do OVNI"></div>
+      <h3>Alienígena</h3>
+      <p>Easter egg do OVNI</p>
+      <p class="spot-credit">Captura do jogo · PC Gamer / Rockstar Games</p>
+    </article></div>
+    </div>
+  </section>
+  <section class="wrap compact"><div class="copy-grid"><article class="copy-card"><h3>QUER PLATINAR 100%</h3><p>Se você quer fechar tudo que o jogo tem pra oferecer sem gastar um fim de semana inteiro rodando sem rumo, aqui tá o atalho: localização exata de cada item raro, sem achismo.</p></article><article class="copy-card"><h3>QUER GRAVAR CONTEÚDO</h3><p>Se você cria vídeo ou Reels sobre o jogo, aqui tá pauta pronta: cada ficha já vem com o achado, a localização e o ângulo certo pra gravar sem perder tempo editando.</p></article></div></section><section class="wrap restored band-section"><p class="eyebrow">POR QUE USAR O MAPA</p><h2>O jeito mais rápido de achar o que ninguém mostra fácil</h2><div class="copy-grid"><article class="copy-card"><p class="eyebrow">01</p><h3>Economize horas</h3><p>Sem rodar o mapa inteiro atrás de um detalhe.</p></article><article class="copy-card"><p class="eyebrow">02</p><h3>Nunca mais perca um achado</h3><p>Cada segredo com localização clara, sem achismo.</p></article><article class="copy-card"><p class="eyebrow">03</p><h3>Conteúdo pronto pra gravar</h3><p>Pauta de vídeo já organizada por categoria.</p></article><article class="copy-card"><p class="eyebrow">04</p><h3>Sempre atualizado</h3><p>Atualização grátis conforme mais segredos saem.</p></article></div></section><section class="wrap" id="material">
+    <p class="eyebrow">O MATERIAL</p><h2>Fichas organizadas por categoria, prontas pra usar</h2><p class="section-copy">As fichas são organizadas por categoria e reúnem a região indicada, pontos de referência e um passo a passo para procurar cada segredo. Os mapas são esquemáticos, e as informações ainda em validação estão sinalizadas nas fichas.</p><p class="section-copy"><strong>QR Code para gameplay em português.</strong> Escaneie o código no rodapé de cada ficha para abrir uma busca no YouTube e conferir vídeos sobre o segredo. Os resultados variam conforme a busca.</p>
+    <div class="gallery" tabindex="0" aria-label="Cinco fichas de demonstração">
+    <figure id="ficha-1">
+      <a href="fichas/ficha-01-com-qr.png" aria-label="Ampliar ficha: Mitsubishi Eclipse">
+        <img src="fichas/ficha-01-com-qr.png" width="1305" height="2048" loading="lazy" decoding="async" alt="Carro raro: Mitsubishi Eclipse">
+      </a>
+      <figcaption>Mitsubishi Eclipse</figcaption>
+    </figure>
+    <figure id="ficha-2">
+      <a href="fichas/ficha-02-com-qr.png" aria-label="Ampliar ficha: Marabunta Hobo Shotgun">
+        <img src="fichas/ficha-02-com-qr.png" width="1305" height="2048" loading="lazy" decoding="async" alt="Arma secreta: Marabunta Hobo Shotgun">
+      </a>
+      <figcaption>Marabunta Hobo Shotgun</figcaption>
+    </figure>
+    <figure id="ficha-3">
+      <a href="fichas/ficha-03-com-qr.png" aria-label="Ampliar ficha: Pé Grande (Skunk Ape)">
+        <img src="fichas/ficha-03-com-qr.png" width="1305" height="2048" loading="lazy" decoding="async" alt="Easter egg: Pé Grande (Skunk Ape)">
+      </a>
+      <figcaption>Pé Grande (Skunk Ape)</figcaption>
+    </figure>
+    <figure id="ficha-4">
+      <a href="fichas/ficha-04-com-qr.png" aria-label="Ampliar ficha: Instalação Subterrânea">
+        <img src="fichas/ficha-04-com-qr.png" width="1305" height="2048" loading="lazy" decoding="async" alt="Área restrita: Instalação Subterrânea">
+      </a>
+      <figcaption>Instalação Subterrânea</figcaption>
+    </figure>
+    <figure id="ficha-5">
+      <a href="fichas/ficha-05-com-qr.png" aria-label="Ampliar ficha: O Barco de Michael">
+        <img src="fichas/ficha-05-com-qr.png" width="1305" height="2048" loading="lazy" decoding="async" alt="Nostalgia: O Barco de Michael">
+      </a>
+      <figcaption>O Barco de Michael</figcaption>
+    </figure></div>
+    <p class="hint">Deslize para ver mais. Toque em uma ficha para ampliar.</p><details class="faq"><summary>Ler as fichas em texto</summary><details><summary>Ficha 01 · Carro Raro</summary><p><strong>Referência em validação.</strong> A fonte cita uma garagem em Vespucci Island. O método de entrada diverge do texto original.</p><p>Dossiê Leonida · Ficha 01 de 05</p><p>guia não oficial</p><p>CARRO RARO</p><p>Mitsubishi Eclipse</p><p>Tributo a Paul Walker</p><p>Réplica do Eclipse verde de Brian O&#x27;Conner (Velozes e Furiosos), escondida numa garagem em Vice City. Pode ser roubada e dirigida livremente.</p><p>Vice City — Vespucci Island</p><p>MOUNT KALAGA</p><p>PORT GELLHORN</p><p>AMBROSIA</p><p>GRASSRIVERS</p><p>VICE CITY</p><p>LEONIDA KEYS</p><p>Garagem da vila (fundos)</p><p>Localização</p><p>Vila residencial na Vespucci Island, bairro à beira-mar de Vice City.</p><p>O carro fica numa garagem fechada, anexa a uma casa branca perto do centro da ilha.</p><p>Como conseguir</p><p>Chegue na vila e localize a garagem anexa à casa branca.</p><p>Quebre o vidro do carro para invadir a garagem.</p><p>Faça a ligação direta segurando os analógicos L e R.</p><p>Bônus: abra o porta-malas pro easter egg surpresa.</p><p>Mapa Completo GTA 6 · +100 Localizações Secretas</p><p>Dificuldade: Fácil · Ficha 01</p><p>Guia não oficial, sem afiliação com a Rockstar Games ou a Take-Two Interactive.</p></details><details><summary>Ficha 02 · Arma Secreta</summary><p><strong>Referência em validação.</strong> A arma e a localização ainda estão em validação.</p><p>Dossiê Leonida · Ficha 02 de 05</p><p>guia não oficial</p><p>ARMA SECRETA</p><p>Marabunta Grande</p><p>Hobo Shotgun</p><p>Variante única de espingarda, escondida num galpão industrial abandonado. Não é vendida em loja, só encontrada explorando.</p><p>South Vice Dale County — arredores de Hamlet</p><p>MOUNT KALAGA</p><p>PORT GELLHORN</p><p>AMBROSIA</p><p>GRASSRIVERS</p><p>VICE CITY</p><p>LEONIDA KEYS</p><p>Galpão industrial</p><p>Localização</p><p>Galpão industrial isolado ao sul de Hamlet, em South Vice Dale County, perto da estrada principal.</p><p>Acesso por uma via secundária pouco movimentada, sem placas.</p><p>Como conseguir</p><p>Entre no galpão e vasculhe todos os cômodos, não só o primeiro.</p><p>A arma fica guardada num dos fundos do prédio.</p><p>Nenhum confronto obrigatório para pegar o item.</p><p>Guarde no cofre de armas do próximo esconderijo.</p><p>Mapa Completo GTA 6 · +100 Localizações Secretas</p><p>Dificuldade: Médio · Ficha 02</p><p>Guia não oficial, sem afiliação com a Rockstar Games ou a Take-Two Interactive.</p></details><details><summary>Ficha 03 · Easter Egg</summary><p><strong>Referência em validação.</strong> A fonte relata um encontro inicial em Gambit Bay. A localização original precisa de revisão.</p><p>Dossiê Leonida · Ficha 03 de 05</p><p>guia não oficial</p><p>EASTER EGG</p><p>Pé Grande</p><p>(Skunk Ape)</p><p>Criatura lendária que some na mata deixando um rastro de névoa até uma efígie humana escondida. Encontro raro e silencioso.</p><p>Pântanos ao sul de Cottonmouth Lake</p><p>MOUNT KALAGA</p><p>PORT GELLHORN</p><p>AMBROSIA</p><p>GRASSRIVERS</p><p>VICE CITY</p><p>LEONIDA KEYS</p><p>Ilhota nos pântanos</p><p>Localização</p><p>Área pantanosa ao sul de Cottonmouth Lake, também avistado perto de Watson Bay, próximo a uma pequena ilha.</p><p>Sem ponto fixo exato, melhor horário é ao entardecer.</p><p>Como conseguir</p><p>Entre nos pântanos a pé ou de barco, com calma.</p><p>Procure pela névoa se movendo entre a vegetação.</p><p>Siga o rastro até encontrar a efígie humana escondida.</p><p>Tire uma foto no Modo Foto pra guardar a prova do achado.</p><p>Mapa Completo GTA 6 · +100 Localizações Secretas</p><p>Dificuldade: Difícil · Ficha 03</p><p>Guia não oficial, sem afiliação com a Rockstar Games ou a Take-Two Interactive.</p></details><details><summary>Ficha 04 · Área Restrita</summary><p><strong>Referência em validação.</strong> A fonte cita South Point Airfield e o código 2134. A ficha original cita 2314. Confirme no jogo.</p><p>Dossiê Leonida · Ficha 04 de 05</p><p>guia não oficial</p><p>ÁREA RESTRITA</p><p>Instalação</p><p>Subterrânea Secreta</p><p>Laboratório abandonado trancado por senha, ligado a um evento alienígena. Precisa do código certo pra não ficar rodando à toa.</p><p>Interior de Leonida — instalação isolada</p><p>MOUNT KALAGA</p><p>PORT GELLHORN</p><p>AMBROSIA</p><p>GRASSRIVERS</p><p>VICE CITY</p><p>LEONIDA KEYS</p><p>Painel com teclado</p><p>Localização</p><p>Entrada discreta de uma instalação de pesquisa abandonada, sinalizada no mapa interativo do pacote.</p><p>Um painel numérico fica ao lado da porta de acesso.</p><p>Código de acesso</p><p>Digite no painel ao lado da porta:</p><p>2314</p><p>Depois da porta, pegue o elevador até o laboratório no subsolo.</p><p>Mapa Completo GTA 6 · +100 Localizações Secretas</p><p>Dificuldade: Médio · Ficha 04</p><p>Guia não oficial, sem afiliação com a Rockstar Games ou a Take-Two Interactive.</p></details><details><summary>Ficha 05 · Nostalgia</summary><p><strong>Referência em validação.</strong> O barco e a localização ainda estão em validação.</p><p>Dossiê Leonida · Ficha 05 de 05</p><p>guia não oficial</p><p>EASTER EGG · NOSTALGIA</p><p>O Barco</p><p>de Michael (GTA 5)</p><p>O mesmo barco roubado de Michael De Santa, com o GPS ainda mostrando o mapa de Los Santos. Referência direta pra quem já jogou GTA 5.</p><p>Leonida Keys — quintal da casa de Jason</p><p>MOUNT KALAGA</p><p>PORT GELLHORN</p><p>AMBROSIA</p><p>GRASSRIVERS</p><p>VICE CITY</p><p>LEONIDA KEYS</p><p>Quintal, início do jogo</p><p>Localização</p><p>No quintal da primeira casa segura de Jason, bem no começo do jogo.</p><p>O barco fica parado, sem necessidade de missão pra acessar.</p><p>Como conseguir</p><p>Vá até o quintal da casa segura logo no início da campanha.</p><p>Suba no barco e confira o GPS embarcado.</p><p>O mapa mostrado é o de Los Santos, de GTA 5.</p><p>Ótimo pra print e vídeo de comparação nostálgica.</p><p>Mapa Completo GTA 6 · +100 Localizações Secretas</p><p>Dificuldade: Fácil · Ficha 05</p><p>Guia não oficial, sem afiliação com a Rockstar Games ou a Take-Two Interactive.</p></details></details>
+    <p class="material-action"><a class="cta" href="#oferta">Quero o mapa completo</a></p>
+  </section>
+  <section class="wrap restored band-section" id="como-funciona"><p class="eyebrow">COMO FUNCIONA</p><h2>Mapa esquemático + ficha individual pra cada segredo</h2><p class="section-copy">Em vez de te entregar só um print do mapa do jogo (que some de tanto zoom e não te diz nada), cada ficha mostra a região real de Leonida redesenhada, o pino exato do achado e a descrição por bairro e ponto de referência — o mesmo jeito que o próprio jogo usa pra te orientar.</p><div class="copy-grid"><article class="copy-card"><h3>📍 Localização por referência real</h3><p>Bairro, rua e ponto de referência, igual ao que aparece no próprio HUD do jogo.</p></article><article class="copy-card"><h3>✅ Passo a passo direto</h3><p>Sem enrolação: o que fazer, em ordem, pra conseguir o item.</p></article></div><h3 class="subhead">Sem perder o fim de semana rodando à toa</h3><div class="copy-grid"><article class="copy-card"><h3>SEM O MAPA</h3><p>Horas pulando de vídeo em vídeo, fórum em inglês, print que não bate com seu jogo, e você ainda não sabe se achou o certo.</p></article><article class="copy-card"><h3>COM O MAPA COMPLETO</h3><p>Você abre a ficha, vê a região, vai direto no ponto, confirma pelo passo a passo. Achou, já parte pro próximo.</p></article></div></section><section class="wrap restored"><p class="eyebrow">O TAMANHO DO MATERIAL</p><h2>Mais de 100 locais, divididos pra você ir direto ao que quer</h2><div class="copy-grid"><article class="copy-card"><h3>🚗 Carros raros</h3><p>Veículos únicos e difíceis de achar sozinho.</p></article><article class="copy-card"><h3>🔫 Armas secretas</h3><p>Variantes que não vendem em loja.</p></article><article class="copy-card"><h3>🥚 Easter eggs &amp; lendas</h3><p>Referências escondidas e criaturas raras.</p></article><article class="copy-card"><h3>🔐 Áreas restritas</h3><p>Locais trancados, com código incluso.</p></article></div><p class="section-copy">Catálogo em expansão: conforme a comunidade documenta novos achados, eles entram no material sem custo extra.</p></section><section class="wrap restored band-section"><p class="eyebrow">É PRA VOCÊ SE...</p><h2>Feito pra quem joga de verdade</h2><ul class="fit-list"><li>Quer platinar o jogo sem perder o final de semana.</li><li>Já zerou a campanha e quer mais motivo pra voltar.</li><li>Cria conteúdo gamer e precisa de pauta pronta.</li><li>Joga com os amigos e quer impressionar achando o que ninguém sabe.</li></ul></section><section class="wrap restored"><p class="eyebrow">NA PRÁTICA</p><h2>O que isso muda pra você</h2><div class="copy-grid"><article class="copy-card"><h3>Localização clara</h3><p>→ você não perde tempo rodando o mapa à toa.</p></article><article class="copy-card"><h3>Categorias separadas</h3><p>→ você escolhe o que caçar primeiro, sem bagunça.</p></article><article class="copy-card"><h3>Atualização grátis</h3><p>→ o material nunca fica desatualizado ou incompleto.</p></article><article class="copy-card"><h3>Formato PDF leve</h3><p>→ acessa direto do celular, até com o jogo pausado do lado.</p></article></div></section><section class="band" id="bonus">
+  <div class="wrap">
+    <p class="eyebrow">+4 bônus grátis inclusos</p>
+    <h2>Pra você começar com o caminho completo</h2>
+    <div class="bonus-grid">
+      <article class="bonus-card">
+        <div class="bonus-art bonus-one" aria-hidden="true"></div>
+        <div class="bonus-copy"><p class="eyebrow">Bônus 01 · Grátis</p><h3>Checklist de 100%</h3>
+        <p>Marque as categorias conforme conclui a busca. Use o checklist para acompanhar o progresso, lembrar o que já encontrou e escolher o que ainda falta explorar.</p></div>
+      </article>
+      <article class="bonus-card">
+        <div class="bonus-art bonus-two" aria-hidden="true"></div>
+        <div class="bonus-copy"><p class="eyebrow">Bônus 02 · Grátis</p><h3>Guia Comece Bem</h3>
+        <p>Tenha à mão atalhos de economia e progresso para as primeiras horas. Consulte o guia para decidir o que priorizar no início do jogo e planejar as próximas buscas.</p></div>
+      </article>
+      <article class="bonus-card">
+        <div class="bonus-art bonus-three" aria-hidden="true"></div>
+        <div class="bonus-copy"><p class="eyebrow">Bônus 03 · Grátis</p><h3>Pauta pra Reels/Shorts</h3>
+        <p>Uma lista de easter eggs com potencial para vídeos curtos. Escolha um achado, use a ficha para chegar ao local e aproveite a descoberta como pauta pra gravar.</p></div>
+      </article>
+      <article class="bonus-card">
+        <div class="bonus-art bonus-four" aria-hidden="true"></div>
+        <div class="bonus-copy"><p class="eyebrow">Bônus 04 · Grátis</p><h3>Atualizações vitalícias</h3>
+        <p>Quando novos segredos forem documentados e adicionados ao guia, eles entram no seu acesso sem custo extra. Você continua consultando o catálogo à medida que ele cresce.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="oferta">
+  <div class="offer-box">
+    <p class="eyebrow">Oferta por tempo limitado</p>
+    <h2>Leve o Mapa Completo + os 4 bônus por um preço único</h2>
+    <div class="mockup"><img src="pacote-leonida.png" width="1536" height="1024" loading="lazy" decoding="async" alt="Mockup do guia em PDF no tablet e celular em um cenário tropical"></div><p class="hint">Mockup ilustrativo do material digital.</p>
+    <ul class="offer-items"><li><span aria-hidden="true">✅</span> 40 Carros Raros, com localização exata</li><li><span aria-hidden="true">✅</span> 27 Armas e Variantes Secretas</li><li><span aria-hidden="true">✅</span> 23 Easter Eggs e Referências Escondidas</li><li><span aria-hidden="true">✅</span> 10 Áreas Restritas, com código de acesso incluso</li><li><span aria-hidden="true">✅</span> Bônus 01 · Checklist de 100%</li><li><span aria-hidden="true">✅</span> Bônus 02 · Guia Comece Bem</li><li><span aria-hidden="true">✅</span> Bônus 03 · Pauta pra Reels/Shorts</li><li><span aria-hidden="true">✅</span> Bônus 04 · Atualizações vitalícias grátis</li></ul>
+    <div class="price"><del>De R$ 47,90</del><strong>R$ 19,90</strong><p>pagamento único · acesso vitalício</p></div>
+    <button class="cta" type="button" disabled title="Link do checkout ainda não informado">QUERO O MAPA COMPLETO →</button>
+    <ul class="pills assurance"><li>🔒 compra protegida</li><li>⚡ acesso imediato</li><li>↩️ garantia de 7 dias</li></ul>
+  </div>
+</section>
+  <section class="wrap restored band-section"><p class="eyebrow">7 DIAS</p><h2>Garantia incondicional</h2><p class="section-copy">Não curtiu? Reembolso integral, sem perguntas.</p></section><section class="wrap restored"><p class="eyebrow">COMO VOCÊ RECEBE</p><h2>Simples, direto, sem complicação</h2><div class="copy-grid"><article class="copy-card"><h3>01</h3><p>Compra aprovada</p></article><article class="copy-card"><h3>02</h3><p>Acesso liberado na hora</p></article><article class="copy-card"><h3>03</h3><p>Baixa o PDF e já começa a caçar</p></article></div></section><section class="wrap restored" id="duvidas"><p class="eyebrow">PERGUNTAS FREQUENTES</p><h2>Antes de qualquer dúvida</h2><div class="faq"><details><summary>O mapa é a arte oficial do jogo?</summary><p>É um mapa esquemático original, redesenhado para mostrar a posição dos segredos e facilitar a consulta.</p></details><details><summary>É produto oficial da Rockstar Games?</summary><p>Não, é um guia não-oficial, feito por fãs, sem afiliação com a Rockstar Games ou a Take-Two Interactive.</p></details><details><summary>Funciona pra qual plataforma?</summary><p>Sim, pra PS5 e Xbox Series X|S. As localizações são por região do mapa, então valem pra qualquer plataforma em que o jogo rodar.</p></details><details><summary>Vou receber atualização se descobrirem mais segredos?</summary><p>Sim, as atualizações são gratuitas e vitalícias, incluídas na mesma compra.</p></details><details><summary>Como eu recebo o material?</summary><p>Em PDF, com acesso liberado imediatamente após a confirmação do pagamento.</p></details><details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia incondicional, com reembolso integral.</p></details></div></section><section class="wrap closing"><h2>Pare de rodar Leonida sem rumo. Vá direto no que importa.</h2><a class="cta" href="#oferta">QUERO O MAPA COMPLETO →</a></section>
+</main>
+<footer><div class="wrap"><p>© 2026 Mapa Completo GTA 6. Todos os direitos reservados.</p><p>Guia não oficial, sem afiliação com a Rockstar Games ou a Take-Two Interactive.</p></div></footer>
+<dialog aria-label="Ficha ampliada">
+  <form method="dialog"><button class="cta" autofocus>Fechar</button></form>
+  <img alt="">
+</dialog>
+<script>
+  const gallery = document.querySelector('.gallery');
+  const dialog = document.querySelector('dialog');
+  const preview = dialog.querySelector('img');
+
+  gallery.addEventListener('click', (event) => {
+    const link = event.target.closest('a');
+    if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !dialog.showModal) return;
+    event.preventDefault();
+    preview.src = link.href;
+    preview.alt = link.querySelector('img').alt;
+    dialog.showModal();
+  });
+</script>
+</body>
+</html>
